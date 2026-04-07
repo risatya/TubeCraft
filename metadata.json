@@ -1,0 +1,5 @@
+{
+  "name": "TubeCraft",
+  "description": "An AI-powered YouTube research and content creation tool. Extract keywords, generate video ideas, and craft full script outlines.",
+  "requestFramePermissions": []
+}
